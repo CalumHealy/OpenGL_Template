@@ -22,58 +22,6 @@ void main() {
 
 // Fragment Shader (sample texture)
 const char* fragmentShaderSource = R"(
-//#version 330 core
-//out vec4 FragColor;
-//in vec2 TexCoord;
-//uniform sampler2D screenTexture;
-//void main() {
-//    FragColor = texture(screenTexture, TexCoord);
-//}
-
-//#version 330 core
-//out vec4 FragColor;
-//in vec2 TexCoord;
-//
-//struct Sphere {
-//    vec4 posRad; // xyz = center, w = radius
-//    vec3 color;
-//};
-//
-//uniform int sphereCount;
-//uniform Sphere spheres[16]; // fixed max count
-//
-//// Ray-sphere intersection
-//bool intersectSphere(vec3 ro, vec3 rd, Sphere s, out float t) {
-//    vec3 oc = ro - s.posRad.xyz;
-//    float b = dot(oc, rd);
-//    float c = dot(oc, oc) - s.posRad.w * s.posRad.w;
-//    float h = b*b - c;
-//    if (h < 0.0) return false;
-//    h = sqrt(h);
-//    t = -b - h;
-//    if (t < 0.0) t = -b + h;
-//    return t > 0.0;
-//}
-//
-//void main() {
-//    // Generate a camera ray
-//    vec2 uv = TexCoord * 2.0 - 1.0;
-//    vec3 ro = vec3(0.0, 0.0, 0.0);   // ray origin (camera)
-//    vec3 rd = normalize(vec3(uv, -1.0)); // ray direction
-//
-//    vec3 color = vec3(0.0);
-//    float closest = 1e9;
-//
-//    for (int i = 0; i < sphereCount; i++) {
-//        float t;
-//        if (intersectSphere(ro, rd, spheres[i], t) && t < closest) {
-//            closest = t;
-//            color = spheres[i].color;
-//        }
-//    }
-//
-//    FragColor = vec4(color, 1.0);
-//}
 
 #version 330 core
 out vec4 FragColor;
